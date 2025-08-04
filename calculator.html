@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .wrapper {
+        width: 320px;
+        padding: 30px;
+        background-color: #0c0c0c;
+        border-radius: 20px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+        .container{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+            grid-template-rows: repeat(4,1fr);
+            gap: 10px;
+            background-color: rgb(12, 12, 12);
+            padding: 30px;
+            margin: auto;
+            width: 90%;
+            height: 70%;
+            border-radius: 20px;
+            justify-items: center;
+            justify-content: center;
+        }
+        .container > div{
+            background-color: rgb(87, 84, 84);
+            color: white;
+            width: 50px;
+            justify-content: center;
+            text-align: center;
+            border-radius: 10px;
+
+        }
+        .container > div:nth-child(5),
+        .container > div:nth-child(10),
+        .container > div:nth-child(15),
+        .container > div:nth-child(20) {
+             background-color: rgb(225, 114, 24); 
+            color: white;
+}
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+    <input type="text" class="display" placeholder="0" readonly>
+    
+    <div class="container">
+        
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>AC</div>
+        <div>/</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>+/-</div>
+        <div>*</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>%</div>
+        <div>-</div>
+        <div>#</div>
+        <div>0</div>
+        <div>.</div>
+        <div>=</div>
+        <div>+</div>
+    </div>
+    </div>
+</body>
+</html>

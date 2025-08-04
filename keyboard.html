@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #eee;
+        }
+
+        .container{
+            display: grid;
+            grid-template-columns: repeat(14,1fr);
+            grid-template-rows: repeat(5,1fr);
+            gap: 10px;
+            background-color: lightgray;
+            padding: 30px;
+            margin: auto;
+            width: 80%;
+            border-radius: 20px;
+        }
+
+        .container > div {
+            background-color:black;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            padding: 10px;
+            color: white;
+        }
+        
+        .container > div:hover {
+            background-color:gray;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            padding: 10px;
+            color: white;
+        }
+
+        #shift,#enter,#ctrl{
+            grid-column: span 2;
+        }
+        #space{
+            grid-column: span 6;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>`</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>0</div>
+        <div>-</div>
+        <div>=</div>
+        <div>backpace</div>
+        <div>tab</div>
+        <div>q</div>
+        <div>w</div>
+        <div>e</div>
+        <div>r</div>
+        <div>t</div>
+        <div>y</div>
+        <div>u</div>
+        <div>i</div>
+        <div>o</div>
+        <div>p</div>
+        <div>[</div>
+        <div>]</div>
+        <div>\</div>
+        <div>caps lock</div>
+        <div>a</div>
+        <div>s</div>
+        <div>d</div>
+        <div>f</div>
+        <div>g</div>
+        <div>h</div>
+        <div>j</div>
+        <div>k</div>
+        <div>l</div>
+        <div>;</div>
+        <div>'</div>
+        <div id="enter">enter</div>
+        <div id="shift">shift</div>
+        <div>z</div>
+        <div>x</div>
+        <div>c</div>
+        <div>v</div>
+        <div>b</div>
+        <div>n</div>
+        <div>m</div>
+        <div><</div>
+        <div>></div>
+        <div>?</div>
+        <div id="shift">shift</div>
+        <div id="ctrl">ctrl</div>
+        <div>fn</div>
+        <div>alt</div>
+        <div id="space">space</div>
+        <div>ctrl</div>
+        <div><</div>
+        <div>^</div>
+        <div>></div>
+    </div>
+</body>
+</html>
